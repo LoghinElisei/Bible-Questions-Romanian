@@ -1,0 +1,76 @@
+
+body {
+    font-size: 16px;
+    border-top: 50px ridge rgb(0, 131, 213); /* Full-site border */
+    border-left: 50px ridge rgb(104, 197, 255);
+    border-right: 50px ridge  rgb(104, 197, 255);
+    border-bottom: 50px ridge rgb(0, 131, 213);
+    margin: 0; /* Removes default margin */
+    padding: 50px; /* Optional: Adds padding inside the border */
+    box-sizing: border-box; /* Includes border in the element's dimensions */
+    
+}
+
+@media (max-width: 768px) {
+    body {
+        font-size: 14px;
+        padding: 10px;
+    }
+
+    .container {
+        width: 100%;
+        margin: 0;
+    }
+}
+@media (max-width: 480px) {
+    body {
+        font-size: 12px;
+        padding: 5px;
+    }
+
+    .container {
+        width: 100%;
+        margin: 0;
+    }
+}
+.options {
+    display: flex;
+    flex-direction: column; /* Stack options vertically */
+    gap: 10px;
+}
+.option {
+    padding: 40px;
+    background-color: #5ccbff;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    font-size: 20px;
+    border-radius: 100px;
+}
+.feedback {
+    margin-top: 20px;
+    font-size: 18px;
+    font-weight: bold;
+}
+.next-btn {
+    margin-top: 20px;
+    padding: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+.question-photo{
+    width: 200px;
+    height: auto;
+    margin-left: 10px;
+    object-fit: cover
+}
+.options-and-image {
+   
+    align-items: center;
+    
+}
